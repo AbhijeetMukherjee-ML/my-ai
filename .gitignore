@@ -1,0 +1,32 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments & secrets
+.venv
+.venv*/
+venv/
+.env
+.env.*
+
+# macOS junk & compiled binaries/bundles
+.DS_Store
+bin/
+*.app/
+
+# Heavy runtime data, backups, models, & generated outputs
+.docai_backups/
+chroma_db/
+blender_projects/
+blender_scripts/
+training_data/
+*.blend
+*.blend1
+*.gguf
+*.safetensors
+sloar_system_of_4_slides.pptx
+Modelfile.lora

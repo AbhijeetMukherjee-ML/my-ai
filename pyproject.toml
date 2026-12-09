@@ -1,0 +1,14 @@
+[project]
+name = "my-ai"
+version = "0.2.0"
+description = "MY AI — 100% offline local AI assistant (Python/Ollama cross-platform + macOS SwiftUI/MLX + Blender 3D)"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "pillow>=11.0.0",
+    "pypdf>=7.1.1",
+    "python-docx>=1.2.0",
+    "python-pptx>=1.0.2",
+    "rich>=15.0.0",
+    "xlsxwriter>=3.2.0",
+]
